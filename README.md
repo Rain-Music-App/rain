@@ -9,7 +9,7 @@
 A desktop music player for Windows, with synced lyrics, a fullscreen stage,<br>
 detailed sound controls and Discord presence. Free, with no account and no ads.
 
-[Download for Windows](https://github.com/Rain-Music-App/rain/releases/latest/download/RainSetup.exe) &nbsp;·&nbsp;
+[Download for Windows](https://github.com/Rain-Music-App/rain/releases/latest/download/Rain-Setup.exe) &nbsp;·&nbsp;
 [Website](https://tryrain.fun) &nbsp;·&nbsp;
 [Releases](https://github.com/Rain-Music-App/rain/releases) &nbsp;·&nbsp;
 [Discord](https://discord.gg/tryrain)
