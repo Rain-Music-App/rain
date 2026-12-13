@@ -188,7 +188,7 @@ Open an [issue](https://github.com/Rain-Music-App/rain/issues) with your Rain ve
 
 ## Credits
 
-Rain is made by [NeiZ](https://github.com/neizsql), Walt and Interne.
+Rain is made by Rain Team.
 
 It is built with [Electron](https://www.electronjs.org) and [music-metadata](https://github.com/Borewit/music-metadata). Lyrics come from [LRCLIB](https://lrclib.net), and online playback relies on [yt-dlp](https://github.com/yt-dlp/yt-dlp). The interface uses the Inter, Archivo and Roboto Flex typefaces, under the SIL Open Font License.
 
