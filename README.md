@@ -16,7 +16,7 @@ detailed sound controls and Discord presence. Free, with no account and no ads.
 
 <br>
 
-<img src="docs/images/home.webp" width="100%" alt="The Rain home screen: a personal greeting, Daily Mixes, Liked songs and recently played albums">
+<img src="docs/images/home.webp" width="100%" alt="The Rain home screen: a personal greeting, mixes made for you and Essentials from your favorite artists">
 
 </div>
 
@@ -51,7 +51,7 @@ Synced lyrics scroll with the song, line by line. Inside the current line, words
 
 If the timing is off, you can shift lyrics earlier or later in 0.25 s steps. Text size, depth and background blur are adjustable.
 
-<img src="docs/images/fullscreen.webp" width="100%" alt="Full screen lyrics for Dancing on the Edge: the cover and controls on the left, synced lyrics on the right with the current line highlighted">
+<img src="docs/images/settings.webp" width="100%" alt="Full screen settings: visualizer modes Rain, Aura, Particles, Bars and None, frame rate, and lyric text size and depth with a live preview">
 
 <br>
 
@@ -70,7 +70,7 @@ Every setting applies live, without interrupting playback.
 
 A limiter always protects the signal from clipping.
 
-<img src="docs/images/sound.webp" width="100%" alt="The Sound page: the 10-band equalizer with Auto EQ enabled and genre presets">
+<img src="docs/images/sound.webp" width="100%" alt="The Sound page: transitions between tracks with DJ mix selected, audio processing, and the 10-band equalizer with Auto EQ and genre presets">
 
 <br>
 
@@ -80,7 +80,7 @@ The full screen stage puts the cover and the lyrics front and center, over a blu
 
 The visualizer runs at 60, 30 or 15 frames per second, to balance smoothness and CPU use. With *Reduce motion* enabled, it stays still.
 
-<img src="docs/images/settings.webp" width="100%" alt="Full screen settings: visualizer modes Rain, Aura, Particles, Bars and None, frame rate, and lyric options">
+<img src="docs/images/fullscreen.webp" width="100%" alt="Full screen: the cover of Telegram 2 by Werenoi over a blurred version of the artwork, with the playback controls below">
 
 <br>
 
